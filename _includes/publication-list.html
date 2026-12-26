@@ -1,0 +1,12 @@
+{% comment %} Lists include.items grouped by category, newest first. {% endcomment %}
+{% for cat in site.data.publications.categories %}
+  {% assign entries = include.items | where: "category", cat.id %}
+  {% if entries.size > 0 %}
+    <h3 class="pub-category">{{ cat.title }}</h3>
+    <ul class="pub-list">
+      {% for post in entries reversed %}
+        <li class="pub">{{ post.citation }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endfor %}

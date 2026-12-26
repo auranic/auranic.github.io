@@ -1,0 +1,19 @@
+---
+layout: archive
+title: "Publications by year"
+permalink: /publications/
+author_profile: true
+---
+{% include base_path %}
+
+<p>You can also browse my publications <a href="{{ base_path }}/publications_topics/">by topic</a> or on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>. The symbols <sup>*</sup> and <sup>^</sup> indicate joint first or joint senior authorship.</p>
+
+{% assign years = site.publications | group_by: "year" | sort: "name" | reverse %}
+<nav class="jump-links" aria-label="Jump to year">
+  {% for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor %}
+</nav>
+
+{% for y in years %}
+  <h2 id="y{{ y.name }}">{{ y.name }}</h2>
+  {% include publication-list.html items=y.items %}
+{% endfor %}

@@ -1,75 +1,61 @@
 ---
 permalink: /
 title: "About"
-excerpt: "About me"
+excerpt: "Andrei Zinovyev, Group Leader in the In Silico / AI department of Evotec, Toulouse. Machine learning, single-cell data and cancer systems biology."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a permanent senior researcher working at <a href="http://www.curie.fr">Institut Curie</a> since 2005.
+I am a Group Leader in the In Silico / AI department of <a href="https://www.evotec.com">Evotec</a> in Toulouse, France. My work focuses on machine learning for biology and drug discovery.
 
-I co-lead and coordinate scientific projects of <a href="http://sysbio.curie.fr">Computational Systems Biology of Cancer</a> team 
-inside the <a href="https://science.institut-curie.org/research/integrated-biology/bioinformatics-biostatistics-epidemiology-and-computational-systems-biology-of-cancer/">Bioinformatics of Cancer department</a>.
+From 2005 to 2023, I was a permanent researcher at <a href="https://curie.fr">Institut Curie</a> in Paris, where I co-led and coordinated the scientific projects of the <a href="https://sysbio.curie.fr">Computational Systems Biology of Cancer</a> team.
 
-From 2019, I hold an interdisciplinary chair at <a href="https://prairie-institute.fr/">Prairie - PaRis Artificial Intelligence Research InstitutE</a>.
-PRAIRIE pursues fundamental research in core areas of AI as well as interdisciplinary work at its interface with sciences and applications.
-My research focus at PRAIRIE is at studying the geometry of high-dimensional spaces of multi-omics data, including single cell data which become abundant 
-in biological research.
+From 2019 to 2024, I held an interdisciplinary chair at <a href="https://prairie-institute.fr/">PRAIRIE, the PaRis Artificial Intelligence Research InstitutE</a>. My research there concerned the geometry of high-dimensional spaces of multi-omics data, including single-cell data, which are becoming abundant in biological research.
 
-My university education was in theoretical physics (cosmology, models of closed Universe with conformal metrics). 
-I did my PhD in computer science under supervision of <a href="https://en.wikipedia.org/wiki/Aleksandr_Gorban">Alexander Gorban</a> on the subject of developing a computationally effective method 
-of <a href="https://en.wikipedia.org/wiki/Elastic_map">elastic maps</a> for constructing non-linear principal manifolds 
-by suggesting an optimization-based generalisation of self-organizing maps.
-After spending 3 years of post-doc in the French analogue of Advanced Studies Institute, <a href="http://www.ihes.fr">Institut des Hautes Etudes Scientifiques (IHES)</a>,
-I got a permanent researcher position at <a href="http://curie.fr">Institut Curie</a> with a mission to participate in building and defining
-strategy of a new systems biology research group.
+I studied theoretical physics at university (cosmology, and models of a closed Universe with conformal metrics).
+I did my PhD in computer science under the supervision of <a href="https://en.wikipedia.org/wiki/Aleksandr_Gorban">Alexander Gorban</a>. In it, I developed a computationally efficient method of <a href="https://en.wikipedia.org/wiki/Elastic_map">elastic maps</a> for constructing non-linear principal manifolds, based on an optimization-based generalization of self-organizing maps.
+I then spent three years as a postdoc at the <a href="https://www.ihes.fr">Institut des Hautes Études Scientifiques (IHES)</a>, the French counterpart of the Institute for Advanced Study, before moving to Institut Curie to help build a new systems biology research group and define its strategy.
 
-I co-author about 120 peer-reviewed publications, 3 books and 16 book chapters. 
-I supervised or co-supervised 15 PhD students.
-I am an active scientific software developer.
-I have extensive experience of scientific and industrial collaborations. 
-I teach short courses on data integration and application of machine learning in cancer research. 
-I constantly participate in the organization of courses, workshops and conferences.
+I have co-authored about 140 peer-reviewed journal articles, 3 books and 16 book chapters, and I have supervised or co-supervised 15 PhD students.
+I actively develop scientific software and have extensive experience of scientific and industrial collaborations.
+I have taught short courses on data integration and the application of machine learning in cancer research, and I have helped to organize many courses, workshops and conferences.
 
 
-Computational Systems Biology of Cancer
+Computational systems biology of cancer
 ------
 
-Together with my group, I was involved in <a href="https://sysbio.curie.fr/projects.html">tens of small and large projects</a> 
-on application of systems biology approach to improve understanding of cancer progression and rationalize cancer treatment.
-We gained internationally recognized expertise in modeling biological networks, 
-application of machine learning to cancer omics data and formalization of biological knowledge.
-Together we've developed <a href="https://sysbio.curie.fr/software.html">many open source software packages</a> for systems biology and biological data analysis,
-widely used by the academic community.
+Together with my group, I have been involved in <a href="https://sysbio.curie.fr/projects.html">dozens of small and large projects</a>
+that apply a systems biology approach to improve our understanding of cancer progression and to rationalize cancer treatment.
+We have gained internationally recognized expertise in modeling biological networks,
+applying machine learning to cancer omics data and formalizing biological knowledge.
+Together, we have developed <a href="https://sysbio.curie.fr/software.html">many open-source software packages</a> for systems biology and biological data analysis,
+which are widely used by the academic community.
 
 
 Methodology of machine learning and artificial intelligence
 ------
 
-Over the past 20 years, I've been developing new and improving existing methods of machine learning
-aimed at tackling the complexity of multi-dimensional data point clouds.
-Together with my long-term collaborators from <a href="https://www2.le.ac.uk/centres/mmc">University of Leicester</a> 
-we develop scalable tools for robust dimensionality reduction, applicable for data distributions
-characterized by non-trivial complex structure and organization. 
-We introduced methods of <a href="https://www.sciencedirect.com/science/article/pii/S0893965906001856">topological graph grammars</a> and 
+For more than 20 years, I have been developing new machine learning methods, and improving existing ones,
+to tackle the complexity of multidimensional data point clouds.
+Together with my long-term collaborators from the <a href="https://www2.le.ac.uk/centres/mmc">University of Leicester</a>,
+I develop scalable tools for robust dimensionality reduction that can be applied to data distributions
+with a complex, non-trivial structure and organization.
+We introduced methods of <a href="https://www.sciencedirect.com/science/article/pii/S0893965906001856">topological graph grammars</a> and
 <a href="https://www.researchgate.net/publication/271642170_Principal_Manifolds_for_Data_Visualisation_and_Dimension_Reduction_LNCSE_58">elastic principal trees and graphs</a>.
-We developed <a href="https://arxiv.org/abs/1901.06328">effective dimension estimates</a> based on data point separability properties. We study
-the phenomenon of <a href="https://royalsocietypublishing.org/doi/full/10.1098/rsta.2017.0237">"blessing of dimensionality"</a> for truely high-dimensional data distributions, and how it can be
-exploited for correcting legacy artificial intelligence systems without re-training them in real-life applications.
-One of the major applications of these mathematical tools today is for dealing with large-scale data coming from 
-biomedicine; for example, from application of single-cell sequencing technology.
+We developed <a href="https://arxiv.org/abs/1901.06328">estimates of effective dimension</a> based on the separability properties of data points. We also study
+the <a href="https://royalsocietypublishing.org/doi/full/10.1098/rsta.2017.0237">"blessing of dimensionality"</a> in truly high-dimensional data distributions, and how it can be
+exploited to correct legacy artificial intelligence systems in real-life applications without retraining them.
+One of the major applications of these mathematical tools today is the analysis of large-scale biomedical data, such as those produced by single-cell sequencing.
 
 
-Dealing with complexity of biological systems through mathematical modeling
+Dealing with the complexity of biological systems through mathematical modeling
 ------
 
-I have extensive experience and long-term interest in the mechanistic modeling
-of biological systems. My special focus is on how one can create realistic
+I have extensive experience and a long-term interest in the mechanistic modeling
+of biological systems, with a special focus on how to create realistic
 dynamic models of large biochemical networks.
-I have long-term interest in model reduction (reducing complexity of mathematical models).
-With my group, we pioneered application of discrete (Boolean) 
+I am also interested in model reduction, that is, in reducing the complexity of mathematical models.
+With my group, I pioneered the application of discrete (Boolean)
 modeling to cancer biology.
-
-

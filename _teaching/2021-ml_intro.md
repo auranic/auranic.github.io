@@ -1,6 +1,7 @@
 ---
 title: "Short course: Introduction to Machine Learning"
 collection: teaching
+excerpt: ""
 type: "M2 students"
 permalink: /teaching/2021-ml_intro
 venue: "Machine Learning in Genomics"

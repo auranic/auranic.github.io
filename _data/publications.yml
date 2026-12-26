@@ -1,0 +1,25 @@
+# Drives /publications/ and /publications_topics/.
+# `id` must match the `category` / `pubtype` value in the front matter of files in _publications/.
+categories:
+  - id: journal
+    title: "Journal articles"
+  - id: conference
+    title: "Peer-reviewed conference proceedings"
+  - id: chapter
+    title: "Peer-reviewed book chapters"
+  - id: preprint
+    title: "Preprints"
+
+topics:
+  - id: MLN
+    title: "Machine learning methods and applications"
+  - id: KNF
+    title: "Knowledge formalization in biology"
+  - id: MMN
+    title: "Mathematical modeling of biological networks"
+  - id: CBO
+    title: "Computational biology"
+  - id: BIO
+    title: "Cancer biology"
+  - id: REV
+    title: "Reviews"

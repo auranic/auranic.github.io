@@ -1,0 +1,19 @@
+---
+layout: archive
+title: "Publications by topic"
+permalink: /publications_topics/
+author_profile: true
+---
+{% include base_path %}
+
+<p>You can also browse my publications <a href="{{ base_path }}/publications/">by year</a> or on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>. The symbols <sup>*</sup> and <sup>^</sup> indicate joint first or joint senior authorship.</p>
+
+<nav class="jump-links" aria-label="Jump to topic">
+  {% for topic in site.data.publications.topics %}<a href="#{{ topic.id }}">{{ topic.title }}</a>{% endfor %}
+</nav>
+
+{% for topic in site.data.publications.topics %}
+  {% assign topic_items = site.publications | where: "pubtype", topic.id %}
+  <h2 id="{{ topic.id }}">{{ topic.title }}</h2>
+  {% include publication-list.html items=topic_items %}
+{% endfor %}

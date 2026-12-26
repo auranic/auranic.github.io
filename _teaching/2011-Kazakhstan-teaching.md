@@ -8,6 +8,4 @@ location: "Alma Ata, Kazakhstan"
 dates: "2011"
 ---
 
-As a part of joint Kazakhstan-France PhD program, I developed and delivered a 40-hours course on Computational Systems Biology
-of Cancer, covering many aspects of technology, data analysis, machine learning techniques, mathematical modeling of networks in cancer
-research. The course included approximately 15 hours of intensive hands-on sessions.
+As part of a joint PhD program between Kazakhstan and France, I developed and delivered a 40-hour course on the computational systems biology of cancer. It covered many aspects of technology, data analysis, machine learning techniques and mathematical modeling of networks in cancer research, and included approximately 15 hours of intensive hands-on sessions.
