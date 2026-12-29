@@ -141,21 +141,22 @@ Physical Biology, PNAS, Nature Communications, Genome Research, BMC Genomics, RN
 
 ## PhD theses supervised or co-supervised
 
-1.	Loic Chadoutaud, “Spatial and Temporal Heterogeneity of single cell transcriptomics data”, 2021-2024
-2.	Aziz Fouche, "Integration of multi-level single cell molecular data to unravel the mechanisms of oncogene activation effect on cellular phenotypes", 2020-2023
-3.	Marco Ruscone, “Modélisation multi-échelle de la progression du cancer”, 2021-2024
-4.	Jaydutt Bhalshankar, “Analyse bioinformatique intégrative de l'hétérogénéité intratumorale génétique dans le neuroblastome à un niveau cellule unique”, 2020-2023
-5.	Jonathan Bac, "Machine learning methods and tools to tackle the complexity of high-dimensional single cell datasets", 2019-2022
-6.	Stephanie Chevalier, “Automatically design Boolean networks from static and dynamical knowledge on a biological system, to model processes such as cell differentiation”, 2019-2022
-7.	Nicolas Sompairac, "Statistical modeling of tumor/microenvironment ecosystem to advance diagnostic and treatment", 2018-2021
-8.	Alexey Guerassimov, "Kinetic model of regulation of translation in eukaryotic cells", 2016-2018 (not finished)
-9.	Urszula Czerwinska, "Deconvolution of cell and environment specific signals and their interactions from complex mixtures in biological samples", 2015-2018
-10.	Marine Le Morvan, "Search for cancer driver mutations using mutation, expression data and biological networks", 2014-2017
-11.	Geraldine Cellier, "Multiscale modeling of early invasion of tumour cell into surrounding tissues", 2012-2015
-12.	Ulykbek Kairov, "Analysis of microarray data for searching genetic markers in cancer" (Kazakhstan), 2009-2012
-13.	Elena Kutumova, "Application of model reduction methods for constructing a composite model of apoptosis signaling" (Russia), 2009-2012
-14.	Anne Biton, "Geometrical analysis of pathway deregulations in bladder cancer", 2008-2011.
-15.	Franck Rapaport, "Integration of gene expression data and gene regulatory networks for the study of cancers", 2005-2008.
+1.	Hugo Chenel, "Machine learning models of cancer dynamics based on transcriptomics data", 2023-2026 (CIFRE industrial PhD thesis)
+2.	Loic Chadoutaud, “Spatial and Temporal Heterogeneity of single cell transcriptomics data”, 2021-2024
+3.	Aziz Fouche, "Integration of multi-level single cell molecular data to unravel the mechanisms of oncogene activation effect on cellular phenotypes", 2020-2023
+4.	Marco Ruscone, “Modélisation multi-échelle de la progression du cancer”, 2021-2024
+5.	Jaydutt Bhalshankar, “Analyse bioinformatique intégrative de l'hétérogénéité intratumorale génétique dans le neuroblastome à un niveau cellule unique”, 2020-2023
+6.	Jonathan Bac, "Machine learning methods and tools to tackle the complexity of high-dimensional single cell datasets", 2019-2022
+7.	Stephanie Chevalier, “Automatically design Boolean networks from static and dynamical knowledge on a biological system, to model processes such as cell differentiation”, 2019-2022
+8.	Nicolas Sompairac, "Statistical modeling of tumor/microenvironment ecosystem to advance diagnostic and treatment", 2018-2021
+9.	Alexey Guerassimov, "Kinetic model of regulation of translation in eukaryotic cells", 2016-2018 (not finished)
+10.	Urszula Czerwinska, "Deconvolution of cell and environment specific signals and their interactions from complex mixtures in biological samples", 2015-2018
+11.	Marine Le Morvan, "Search for cancer driver mutations using mutation, expression data and biological networks", 2014-2017
+12.	Geraldine Cellier, "Multiscale modeling of early invasion of tumour cell into surrounding tissues", 2012-2015
+13.	Ulykbek Kairov, "Analysis of microarray data for searching genetic markers in cancer" (Kazakhstan), 2009-2012
+14.	Elena Kutumova, "Application of model reduction methods for constructing a composite model of apoptosis signaling" (Russia), 2009-2012
+15.	Anne Biton, "Geometrical analysis of pathway deregulations in bladder cancer", 2008-2011.
+16.	Franck Rapaport, "Integration of gene expression data and gene regulatory networks for the study of cancers", 2005-2008.
 
 
 ## Participation in PhD juries as a referee
