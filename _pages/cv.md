@@ -159,13 +159,14 @@ Physical Biology, PNAS, Nature Communications, Genome Research, BMC Genomics, RN
 16.	Franck Rapaport, "Integration of gene expression data and gene regulatory networks for the study of cancers", 2005-2008.
 
 
-## Participation in PhD juries as a referee
+## Participation in PhD/HDR juries as a referee
 
-1.	Francisco Avila Cobos, "Addressing challenges in transcriptome annotation and cell-type heterogeneity through integration of omics datasets and computational deconvolution", Ghent, June 2020.
-2.	Natalia Rubanova, "MasterPATH: network analysis of functional genomics screening data", Paris, February 2018
-3.	Christophe Becavin, "Dimensionality reduction and pathway network analysis of transcriptome data: Application to T-cell characterization", Paris, December 2010.
-4.	Michel Journee, "Geometric algorithms for component analysis with a view to gene expression data analysis", Liege, June 2009.
-5.	Nora Nonne, "Étude de l'action des microARN : mécanismes et cibles", Paris, November, 2009.
+1.	Nicolas Alcala, "The measure and dynamics of biodiversity: from population genetics to cancer ecosystems", International Agency for Research on Cancer, Lyon, December 2026 (HDR)
+2.	Francisco Avila Cobos, "Addressing challenges in transcriptome annotation and cell-type heterogeneity through integration of omics datasets and computational deconvolution", Ghent, June 2020.
+3.	Natalia Rubanova, "MasterPATH: network analysis of functional genomics screening data", Paris, February 2018
+4.	Christophe Becavin, "Dimensionality reduction and pathway network analysis of transcriptome data: Application to T-cell characterization", Paris, December 2010.
+5.	Michel Journee, "Geometric algorithms for component analysis with a view to gene expression data analysis", Liege, June 2009.
+6.	Nora Nonne, "Étude de l'action des microARN : mécanismes et cibles", Paris, November, 2009.
 
 ## Publications (see the [complete list of my citations in Google Scholar](https://scholar.google.fr/citations?user=r29H9sQAAAAJ))
 
@@ -375,6 +376,10 @@ See the list in [arXiv](https://arxiv.org/find/all/1/all:+zinovyev/0/1/0/all/0/1
 
 ## Invited talks and special sessions
 
+* Predict earlier, fail less: in silico disease modeling in drug discovery. Invited talk at the symposium [Artificial Intelligence for Biological Discovery: Methods and Applications](https://www.umontpellier.fr/en/agenda/intelligence-artificielle-pour-la-decouverte-biologique-methodes-et-applications), University of Montpellier, France, 19 November 2026
+* Complex and simple AI/ML models for harnessing molecular data in oncology. Invited talk at [Toulouse Onco Week 2025](https://www.toulouse-onco-week.org/en/programme-scientifique/programme/16), Toulouse, France, 5 February 2025
+* Invited talk at the 10th [Knowledge Graphs in Drug Discovery](https://www.linkedin.com/posts/andrei-zinovyev-joins-tony-seale-and-mayla-share-7240258420291833857-DQ8S/) webinar, organized by Biorelate, online event, 2024
+* Patient trajectories derived from synchronic clinical datasets. Invited seminar at the [Cancer Research Center of Toulouse (CRCT)](https://www.crct-inserm.fr/evenement/conference-patient-trajectories-derived-from-synchronic-clinical-datasets-andrei-zinovyev-evotec/), Toulouse, France, 17 November 2023
 * High-dimensional geometry of complex molecular data. Plenary talk at the Baltic Forum on Neuroscience, Artificial Intelligence and Complex Systems, 11 September 2021, Kaliningrad, Russia
 * Random walks in biological networks. Keynote talk at the French regional conference on complex systems, 27 May 2021, online event
 * Artificial Intelligence in Biomedicine. Keynote talk at the TRANSYS summer school (online meeting), 24 November 2020
