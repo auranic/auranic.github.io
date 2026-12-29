@@ -9,7 +9,6 @@ redirect_from:
 **Contact:** Evotec, 195 Route d'Espagne, 31100 Toulouse, France  
 **E-mail:** andrey.zinovyev@evotec.com  
 **Website:** https://andreizinovyev.site  
-**Born:** 23 September 1974 in Krasnoyarsk, USSR (Russia)  
 **Languages:** English (fluent), French (fluent), Russian (native)
 
 ## Current position

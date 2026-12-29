@@ -18,7 +18,7 @@ I studied theoretical physics at university (cosmology, and models of a closed U
 I did my PhD in computer science under the supervision of <a href="https://en.wikipedia.org/wiki/Aleksandr_Gorban">Alexander Gorban</a>. In it, I developed a computationally efficient method of <a href="https://en.wikipedia.org/wiki/Elastic_map">elastic maps</a> for constructing non-linear principal manifolds, based on an optimization-based generalization of self-organizing maps.
 I then spent three years as a postdoc at the <a href="https://www.ihes.fr">Institut des Hautes Études Scientifiques (IHES)</a>, the French counterpart of the Institute for Advanced Study, before moving to Institut Curie to help build a new systems biology research group and define its strategy.
 
-I have co-authored about 140 peer-reviewed journal articles, 3 books and 16 book chapters, and I have supervised or co-supervised 15 PhD students.
+I have co-authored more than 160 peer-reviewed journal articles and conference papers, 3 books and 16 book chapters, and I have supervised or co-supervised 15 PhD students.
 I actively develop scientific software and have extensive experience of scientific and industrial collaborations.
 I have taught short courses on data integration and the application of machine learning in cancer research, and I have helped to organize many courses, workshops and conferences.
 
